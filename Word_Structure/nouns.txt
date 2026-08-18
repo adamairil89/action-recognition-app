@@ -1,0 +1,6 @@
+toilet
+mall
+hotel
+restaurant
+taxi
+hospital
