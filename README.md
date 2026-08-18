@@ -48,6 +48,10 @@
 
    *(Press* ***`q`*** *on your keyboard while focusing on the camera window to exit).*
 
+### View my workshop team's video with my app in it:
+
+Youtube Link: https://youtu.be/OSQeACU_djQ?si=ohgcWWHXruBs5mtv
+
 ## 2. App Explanation
 
 This application uses **MediaPipe** to extract hand wireframe keypoints (landmarks) and a **TensorFlow** deep learning model to perform real-time sign language action recognition.
